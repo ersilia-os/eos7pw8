@@ -1,0 +1,40 @@
+{
+  "eos_id": "eos7pw8",
+  "slug": "syba-synthetic-accessibility",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "ml_task": "classification",
+  "status": "extracted",
+  "caveat": "The hard-to-synthesise class is synthetic: Nonpher-generated analogues, not measured compounds. The model learns to separate real ZINC structures from perturbed versions; its output is a continuous score.",
+  "label_origin": "membership",
+  "negatives": "synthetic",
+  "training_subset": "full",
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "syba_score",
+      "status": "extracted",
+      "file": "data/syba_score.csv",
+      "n_rows": 1386706,
+      "n_positives": 693353,
+      "label_type": "binary",
+      "label_rule": "1 = easy to synthesise (a ZINC15 structure), 0 = hard to synthesise (a Nonpher-generated analogue)",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 1,
+      "source": "https://github.com/lich-uct/syba/blob/30929eb2d3b9a03bef326a1f5180f26f55b19a29/docs/data/structures_2.csv.gz",
+      "dataset_url": "https://github.com/lich-uct/syba",
+      "source_key": "1: ZINC column of structures_2.csv.gz; 0: NONPHER column of structures_1.csv.gz",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "unrecorded",
+      "evidence": "docs/notebooks/prepare_fragment_counts.ipynb reads HS from structures_1 (NONPHER) and ES from structures_2 (ZINC); the stored file equals those two columns row for row (checked 2026-12-23)",
+      "confidence": "high",
+      "note": "The model's own output is a continuous score; this is the binary set its fragment counts were built from. The SYBA repository is GPL-3.0; no separate data licence was found. The second file, structures_1.csv.gz, is in the same folder. n_unparseable_smiles counted with RDKit 2026.03.3."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
