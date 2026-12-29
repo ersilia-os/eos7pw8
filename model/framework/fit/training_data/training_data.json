@@ -29,7 +29,7 @@
       "data_license_basis": "unrecorded",
       "evidence": "docs/notebooks/prepare_fragment_counts.ipynb reads HS from structures_1 (NONPHER) and ES from structures_2 (ZINC); the stored file equals those two columns row for row (checked 2026-12-23)",
       "confidence": "high",
-      "note": "The model's own output is a continuous score; this is the binary set its fragment counts were built from. The SYBA repository is GPL-3.0; no separate data licence was found. The second file, structures_1.csv.gz, is in the same folder. n_unparseable_smiles counted with RDKit 2026.03.3."
+      "note": "10,287 rows of the easy half repeat an earlier SMILES; the authors counted them, so they stay. The model's own output is a continuous score; this is the binary set its fragment counts were built from. The SYBA repository is GPL-3.0; no separate data licence was found. The second file, structures_1.csv.gz, is in the same folder. n_unparseable_smiles counted with RDKit 2026.03.3."
     }
   ],
   "migration": {
